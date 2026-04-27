@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Dress</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        header {
+            background: #c2185b;
+            color: white;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+        .hero {
+            background: url('https://via.placeholder.com/1200x400?text=Fashion+Dress') no-repeat center;
+            background-size: cover;
+            color: black;
+            text-align: center;
+            padding: 50px 10px;
+            font-family: 'Times New Roman';
+        }
+        .hero button {
+            padding: 10px 20px;
+            background: #c2185b;
+            border: none;
+            cursor: pointer;
+        }
+        .produk-container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .produk {
+            border: 1px solid #c2185b;
+            padding: 15px;
+            width: 200px;
+            text-align: center;
+        }
+        .produk img {
+            width: 100%;
+        }
+        footer {
+            background: #c2185b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        button {
+            background: #c2185b;
+            color: white;
+            border-color: #c2185b;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 id="logo">Arthae'</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="produk.html">Product</a>
+        <a href="#">category</a>
+        <a href="#">shopping cart</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <h1>Welcome</h1>
+        <p>Show your beauty, make your self happy</p>
+        <button>Shop now !</button>
+    </section>
+
+    <!-- Produk -->
+    <section id="produk-unggulan">
+        <h2 style="text-align:center;">Recommendation</h2>
+        <div class="produk-container">
+
+            <div class="produk">
+                <img src="PRORAL.jpeg" alt="Dress Floral">
+                <h3>Dress Floral</h3>
+                <p>Rp 180.000</p>
+                <button>Add To Cart</button>
+            </div>
+
+            <div class="produk">
+                <img src="CASUAL.jpeg" alt="Dress Casual">
+                <h3>Dress Casual</h3>
+                <p>Rp 150.000</p>
+                <button>Add To Cart</button>
+            </div>
+
+            <div class="produk">
+                <img src="PARTY.jpeg" width="736px" height="270px"">
+                <h3>Dress Party</h3>
+                <p>Rp 250.000</p>
+                <button>Add To Cart</button>
+            </div>
+
+            <div class="produk">
+                <img src="ELEGANT.jpeg">
+                <h3>Dress Elegan</h3>
+                <p>Rp 300.000</p>
+                <button>Add To Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Contact: Arthae'@email.com | 0811-1155-5555</p>
+    <p>&copy; 2026 Arthae' . All rights reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,234 @@
+* { box-sizing: border-box;}
+:root {
+    --Utama: #c2185b;
+    --Gelap: #050505;
+    --Gelap-2: #121212;
+    --Text-Terang: #ffffff;
+    --Text-Abu: #eacccc;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: var(--Text-Terang);
+    color: var(--Gelap);
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: var(--Text-Terang);
+    border-bottom: 1px solid var(--Utama);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+.e-nama {
+    font-size: 1.5rem;
+    color: var(--Utama);
+    margin: 0;
+
+}
+
+nav a {
+    color: var(--Gelap);
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.active {
+    color: var(--Gelap);
+}
+
+.page-title {
+    text-align: center;
+    padding: 60px 20px 20px;
+}
+
+.page-title h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: var(--Gelap);
+}
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px 5%;
+    flex-wrap: wrap;
+}
+
+.btn-filter {
+    background: var(--Text-Abu);
+    color: var(--Text-Terang);
+    border: 1px solid var(--Utama);
+    padding: 10px 22px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-filter:hover, .btn-filter.active {
+    border-color: var(--Utama);
+    color: var(--Utama);
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 30px 5%;
+}
+
+.card {
+    background: var(--Text-Abu);
+    border: 1px solid var(--Utama);
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+    transition: all 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: var(--Utama);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background: #222;
+}
+
+.card small {
+    display: block;
+    color: var(--Utama);
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin: 5px 0 10px;
+    color: var(--Text-Terang);
+}
+
+.card p {
+    color: var(--Text-Terang);
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn-buy {
+    background: transparent;
+    color: var(--Utama);
+    border: 1px solid var(--Utama);
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 8px;
+    width: 100%;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-buy:hover {
+    background: var(--Utama);
+    color: var(--Text-Terang);
+}
+
+footer {
+    background: var(--Text-Abu);
+    color: var(--Text-Terang);
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+    border-top: 1px solid var(--Utama);
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin-left: 0;
+        font-size: 0.8rem;
+    }
+
+    .filter-container {
+        gap: 8px;
+        padding: 15px 2%;
+    }
+
+    .btn-filter {
+        padding: 8px 16px;
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .produk-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 20px 3%;
+    }
+
+    .card {
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    .card img {
+        height: 130px;
+        margin-bottom: 10px;
+    }
+
+    .card h3 {
+        font-size: 0.9rem;
+        margin: 5px 0;
+    }
+
+    .card p {
+        font-size: 0.95rem;
+        margin-bottom: 10px;
+    }
+
+    .btn-buy {
+        padding: 8px 5px;
+        font-size: 0.7rem;
+        border-radius: 5px;
+    }
+
+    .card small {
+        font-size: 0.6rem;
+    }
+}
